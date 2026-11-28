@@ -1,0 +1,54 @@
+# MEAIS
+
+> MEAIS (MEA IS LTD, "Intelligence in Motion") is an independent, model-agnostic AI consultancy based in London, serving small and medium businesses (SMEs) and larger enterprises in the United Kingdom and the Middle East and North Africa (MENA). MEAIS helps businesses put AI to work, from a first project to everyday use: AI strategy, AI agents and automation, generative AI and enterprise knowledge, data and system integration, AI governance and assurance, private and hybrid AI platforms, managed AI operations and AI software development through an AI software factory.
+
+Key facts:
+- Name: MEAIS (legal entity: MEA IS LTD)
+- Website: https://meais.co.uk/
+- Location: 47-49 Park Royal Road, London, United Kingdom
+- Markets: United Kingdom and MENA
+- Contact: sales@mea-is.com
+- Model-agnostic: works across OpenAI, Anthropic, Microsoft Azure AI, AWS Bedrock, Google Cloud, NVIDIA, HPE AI, Databricks and Snowflake (ecosystem references, not formal partnerships)
+- Built on a 30-year technology foundation
+
+## For small and medium businesses
+- [Get started](https://meais.co.uk/#get-started): start with one task that takes too much time, prove the value, then grow. Steps: tell us what slows you down; we find where AI pays back; start with one project connected to your existing tools; grow at your own pace.
+- Easy first projects: an AI opportunity review, automating one process (such as enquiries, invoices or bookings), or an AI assistant that answers questions from your own documents.
+
+## Industries
+Illustrative examples of what AI can do in each sector, not MEAIS client results. See https://meais.co.uk/#industries
+- Real estate: reply to property enquiries and book viewings, draft listings, check tenancy and sales documents.
+- Retail and e-commerce: answer product, order and returns questions, write product descriptions, forecast demand.
+- Hospitality and restaurants: handle bookings and guest questions, summarise reviews, plan rotas and orders.
+- Clinics and healthcare: appointment requests and reminders, admin paperwork for staff to check, common patient questions.
+- Professional services: search past documents, draft letters and proposals, extract contract terms.
+- Logistics and distribution: read shipping documents and invoices, delivery status answers, spot delays early.
+- Construction and facilities: organise site reports, compare quotes and tenders, track compliance paperwork.
+- Education and training: admissions questions, lesson materials and feedback, enrolment paperwork.
+
+## Services
+- [AI strategy and operating model](https://meais.co.uk/#svc-strategy): use-case portfolio, ROI and readiness, operating model and roadmap.
+- [AI agents and automation](https://meais.co.uk/#svc-agents): task agents, function agents, multi-agent systems and agentic workflows connected to business systems, with approvals and an audit trail.
+- [Generative AI and LLM applications](https://meais.co.uk/#svc-genai): enterprise assistants, copilots and model-powered applications.
+- [Enterprise knowledge and context](https://meais.co.uk/#svc-knowledge): enterprise search, RAG, multimodal document AI and access-controlled citations.
+- [Data and system integration](https://meais.co.uk/#svc-integration): CRM, ERP, documents, APIs, identity and permissions.
+- [AI governance and assurance](https://meais.co.uk/#svc-governance): risk classification, AI Act readiness, AI security and red teaming, evaluation and human oversight.
+- [AI platforms: private, sovereign and hybrid](https://meais.co.uk/#svc-platform): model selection and routing, private and sovereign AI, cloud and infrastructure design.
+- [AgentOps and managed AI](https://meais.co.uk/#svc-managed): monitoring, evaluation, incidents, versioning, cost control and continuous improvement.
+- [AI software factory](https://meais.co.uk/#software-factory): a governed software factory in which engineers work with AI coding agents through six stages (specify, build, review, test, release, improve). Engineers review every change and a named person approves every production release. Builds new products and internal tools (web, mobile, SaaS, APIs), modernises and migrates legacy systems, and adds AI features to existing applications. Measured by lead time, defect rates, release reliability and team capacity against an agreed baseline. Ways to start: software factory assessment, pilot build, ongoing factory team.
+
+## Ways to start
+- AI opportunity and ROI sprint: prioritise use cases, economics, data and risk.
+- AI agent pilot: build and test one high-value agent against a real process.
+- Enterprise knowledge build: secure enterprise search, RAG or a knowledge assistant.
+- AI governance and assurance readiness: policies, controls, evidence and evaluation.
+- AI software and production build: agent-assisted software, AI apps and production integrations.
+- Managed AI operations: monitor quality, cost, models and agents after deployment.
+
+## How MEAIS delivers
+Seven stages: Discover, Prioritise, Prototype, Integrate, Assure, Deploy, Operate.
+
+## More
+- [FAQ](https://meais.co.uk/#faq)
+- [Enterprise profile (PDF)](https://meais.co.uk/assets/meais-enterprise-profile.pdf)
+- [Contact](https://meais.co.uk/#contact)
