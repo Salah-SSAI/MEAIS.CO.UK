@@ -1,0 +1,10 @@
+button,a{-webkit-tap-highlight-color:#508dc433}button{touch-action:manipulation}
+#navigation a:focus-visible,.menu-toggle:focus-visible,.text-link:focus-visible,.kinetic-words button:focus-visible,.service-tabs button:focus-visible{outline:3px solid #508dc4;outline-offset:5px}
+@media(max-width:760px){
+ #navigation{max-height:calc(100dvh - 80px);overflow-y:auto;overscroll-behavior:contain}
+ #navigation.open{box-shadow:0 20px 35px #07121e33}
+ #navigation>a{min-height:48px;display:flex;align-items:center}
+ .service-tabs button{width:100%}
+ .profile-link{display:flex;flex-wrap:wrap;gap:10px;line-height:1.6}
+ .profile-link>span{white-space:nowrap}
+}

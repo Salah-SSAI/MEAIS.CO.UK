@@ -1,0 +1,11 @@
+/* One native document scroller on phones: no nested rooms or camera movement. */
+@media(max-width:760px){
+ html:has(.spatial-ready){height:auto;overflow-x:clip;overflow-y:auto;scroll-behavior:auto}
+ body.spatial-ready{position:relative;inset:auto;height:auto;min-height:100svh;overflow:visible;width:100%}
+ .spatial-ready main{position:relative;inset:auto;width:100%;height:auto;transform:none!important;transition:none;will-change:auto}
+ .spatial-ready .spatial-room{position:relative;left:auto;top:auto;width:100%;height:auto;min-height:0;max-height:none;overflow:visible;overscroll-behavior:auto;visibility:visible!important;scroll-margin-top:76px;padding:54px 6%;}
+ .spatial-ready .hero{height:max(760px,100svh);min-height:760px;padding:0;overflow:clip}
+ .spatial-ready .contact>footer{margin-bottom:-54px}
+ .spatial-ready .hero-workspace{height:100%}
+ .spatial-ready .identity-links a{backdrop-filter:none}
+}
