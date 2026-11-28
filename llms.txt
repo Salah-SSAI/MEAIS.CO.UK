@@ -7,7 +7,7 @@ Key facts:
 - Website: https://meais.co.uk/
 - Location: 47-49 Park Royal Road, London, United Kingdom
 - Markets: United Kingdom and MENA
-- Contact: sales@mea-is.com
+- Contact: salah@meais.co.uk
 - Model-agnostic: works across OpenAI, Anthropic, Microsoft Azure AI, AWS Bedrock, Google Cloud, NVIDIA, HPE AI, Databricks and Snowflake (ecosystem references, not formal partnerships)
 - Built on a 30-year technology foundation
 
