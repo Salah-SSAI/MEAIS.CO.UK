@@ -1,0 +1,10 @@
+{
+  "provider": "ga4",
+  "measurement_id": "",
+  "experiment": {
+    "id": "homepage-cta-v1",
+    "enabled": false,
+    "control": "Find your first workflow",
+    "variant": "Find where AI can save time"
+  }
+}

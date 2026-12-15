@@ -1,0 +1,158 @@
+[
+  {
+    "path": "/",
+    "title": "AI-native Services UK & MENA | MEAIS",
+    "description": "Find the work slowing your business down. MEAIS builds connected knowledge, managed AI agents and business software, with people accountable for the result.",
+    "canonical": "https://www.meais.co.uk/"
+  },
+  {
+    "path": "/services/",
+    "title": "AI-native Services: Knowledge, Agents & Delivery | MEAIS",
+    "description": "Explore Company Brain, Managed AI Agents, Fractional AI Operator and the delivery studios and foundations that support them.",
+    "canonical": "https://www.meais.co.uk/services/"
+  },
+  {
+    "path": "/services/company-brain/",
+    "title": "Company Brain & Enterprise Knowledge | MEAIS",
+    "description": "Give your team a dependable way to find and use approved company information, with source references and access boundaries.",
+    "canonical": "https://www.meais.co.uk/services/company-brain/"
+  },
+  {
+    "path": "/services/managed-ai-agents/",
+    "title": "Managed AI Agent Services UK & MENA | MEAIS",
+    "description": "Design, connect and operate agents for repeatable business tasks, with defined permissions, review steps and ongoing evaluation.",
+    "canonical": "https://www.meais.co.uk/services/managed-ai-agents/"
+  },
+  {
+    "path": "/services/fractional-ai-operator/",
+    "title": "Fractional AI Leadership & Operations | MEAIS",
+    "description": "Bring direction, delivery coordination and ongoing review together without assuming you need to build a full internal AI function first.",
+    "canonical": "https://www.meais.co.uk/services/fractional-ai-operator/"
+  },
+  {
+    "path": "/services/software-factory/",
+    "title": "AI Software Development & Modernisation | MEAIS",
+    "description": "Create and modernise applications, internal tools and AI features through an engineering process supported by AI.",
+    "canonical": "https://www.meais.co.uk/services/software-factory/"
+  },
+  {
+    "path": "/services/design-factory/",
+    "title": "AI-assisted Product & Service Design | MEAIS",
+    "description": "Shape service journeys, interfaces and prototypes so the value is clear before a larger build begins.",
+    "canonical": "https://www.meais.co.uk/services/design-factory/"
+  },
+  {
+    "path": "/services/data-factory/",
+    "title": "AI Document Processing & Data Services | MEAIS",
+    "description": "Organise documents, data flows and quality checks so AI systems can use information with a clear purpose and owner.",
+    "canonical": "https://www.meais.co.uk/services/data-factory/"
+  },
+  {
+    "path": "/services/content-factory/",
+    "title": "AI-assisted Content & Editorial Services | MEAIS",
+    "description": "Build a repeatable content process from research and briefs through original drafts, expert review and publication.",
+    "canonical": "https://www.meais.co.uk/services/content-factory/"
+  },
+  {
+    "path": "/services/ai-strategy/",
+    "title": "AI Strategy Consulting UK & MENA | MEAIS",
+    "description": "Identify a practical starting point, assess readiness and define what a worthwhile result would look like.",
+    "canonical": "https://www.meais.co.uk/services/ai-strategy/"
+  },
+  {
+    "path": "/services/systems-integration/",
+    "title": "AI Systems & Data Integration | MEAIS",
+    "description": "Link approved business information, APIs and workflows with identity, permissions and failure handling considered from the start.",
+    "canonical": "https://www.meais.co.uk/services/systems-integration/"
+  },
+  {
+    "path": "/services/agent-security/",
+    "title": "AI Agent Security & Governance | MEAIS",
+    "description": "Define agent identities, permissions, execution boundaries, evaluation and human approval around the actual business risk.",
+    "canonical": "https://www.meais.co.uk/services/agent-security/"
+  },
+  {
+    "path": "/services/private-ai/",
+    "title": "Private & Hybrid AI Deployment | MEAIS",
+    "description": "Assess model and hosting options against the information, integration, residency and operational requirements of your use case.",
+    "canonical": "https://www.meais.co.uk/services/private-ai/"
+  },
+  {
+    "path": "/solutions/",
+    "title": "Business AI Workflows: Customer, Sales & Documents | MEAIS",
+    "description": "Explore illustrative AI workflows for customer cases, sales preparation, documents and internal knowledge, with human approval and defined access.",
+    "canonical": "https://www.meais.co.uk/solutions/"
+  },
+  {
+    "path": "/solutions/customer-operations/",
+    "title": "Customer operations AI Workflow | MEAIS",
+    "description": "Bring the case history, approved guidance and next action into one reviewable workflow.",
+    "canonical": "https://www.meais.co.uk/solutions/customer-operations/"
+  },
+  {
+    "path": "/solutions/sales-operations/",
+    "title": "Sales operations AI Workflow | MEAIS",
+    "description": "Help the team prepare relevant account context and follow-up drafts without losing control of what gets sent.",
+    "canonical": "https://www.meais.co.uk/solutions/sales-operations/"
+  },
+  {
+    "path": "/solutions/document-operations/",
+    "title": "Document operations AI Workflow | MEAIS",
+    "description": "Extract the fields that matter, highlight exceptions and prepare a reviewable record for the next system.",
+    "canonical": "https://www.meais.co.uk/solutions/document-operations/"
+  },
+  {
+    "path": "/solutions/internal-knowledge/",
+    "title": "Internal knowledge AI Workflow | MEAIS",
+    "description": "Make approved policies and operating knowledge easier to retrieve, with references people can check.",
+    "canonical": "https://www.meais.co.uk/solutions/internal-knowledge/"
+  },
+  {
+    "path": "/insights/",
+    "title": "AI-native Service Guides & Insights | MEAIS",
+    "description": "Read practical guides to AI-native services, choosing a first workflow, evaluating value and keeping people accountable.",
+    "canonical": "https://www.meais.co.uk/insights/"
+  },
+  {
+    "path": "/insights/what-is-an-ai-native-service/",
+    "title": "What is an AI-native service? | MEAIS",
+    "description": "A practical explanation of how people, agents and software combine to deliver an ongoing business service.",
+    "canonical": "https://www.meais.co.uk/insights/what-is-an-ai-native-service/"
+  },
+  {
+    "path": "/insights/choosing-your-first-ai-workflow/",
+    "title": "Choose the bottleneck before the technology | MEAIS",
+    "description": "How to choose a first AI workflow that is meaningful, testable and bounded enough to evaluate.",
+    "canonical": "https://www.meais.co.uk/insights/choosing-your-first-ai-workflow/"
+  },
+  {
+    "path": "/approach/",
+    "title": "Our Methodology: Assess, Build & Operate AI | MEAIS",
+    "description": "Explore how MEAIS assesses a bottleneck, proves a workflow, connects it with control and operates it with measurable review.",
+    "canonical": "https://www.meais.co.uk/approach/"
+  },
+  {
+    "path": "/about/",
+    "title": "About MEAIS | The AI-native Service House",
+    "description": "Meet the MEAIS approach: a London-based AI-native service house connecting strategy, knowledge, agents, software and operation for UK and MENA organisations.",
+    "canonical": "https://www.meais.co.uk/about/"
+  },
+  {
+    "path": "/contact/",
+    "title": "Find Your First AI Workflow | Contact MEAIS",
+    "description": "Tell MEAIS about the task that slows your team down. Discuss an AI opportunity, Company Brain, managed agents or an operating engagement.",
+    "canonical": "https://www.meais.co.uk/contact/"
+  },
+  {
+    "path": "/insights/ai-native-service-film/",
+    "title": "AI-native Service House Video & Transcript | MEAIS",
+    "description": "Watch the MEAIS explainer and read its transcript: the business problems, value and operating model behind an AI-native service house.",
+    "canonical": "https://www.meais.co.uk/insights/ai-native-service-film/"
+  },
+  {
+    "path": "/privacy/",
+    "title": "Privacy and Website Information | MEAIS",
+    "description": "How the MEAIS website prepares enquiry drafts locally, handles optional analytics choices and provides a contact for information requests.",
+    "canonical": "https://www.meais.co.uk/privacy/"
+  }
+]
