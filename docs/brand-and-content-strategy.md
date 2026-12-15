@@ -6,6 +6,8 @@ Retain **MEAIS** as the primary name and adopt **The AI-native service house** a
 
 Lead proposition: **Less busywork. More business.**
 
+Brand pronunciation: **Mias**, as confirmed by the owner. Do not spell the letters aloud. Keep **MEAIS** as the written brand in titles, diagrams, captions and the website; use the phonetic form in speech-generation input where needed.
+
 Supporting explanation: **We find the work that slows your business down, build AI into the workflow, and keep it running with people accountable for the result.**
 
 This is proposed positioning and a service architecture, not evidence of historical delivery or a new legal identity.

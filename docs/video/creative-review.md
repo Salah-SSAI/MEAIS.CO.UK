@@ -16,7 +16,7 @@ Subjective readiness assessment, not a conversion prediction: problem recognitio
 
 ## Film and accessibility
 
-85-second, 1280×720 H.264 MP4 with British English narration generated through ElevenLabs (Alice; multilingual v2). Original motion graphics are rendered from editable Python source. No stock customer footage, invented dashboards or borrowed video clips are used. Display labels are deliberately brief. Motion follows a simple connected-workflow metaphor. Captions derive from word-timed transcription of the final narration, not guessed speaking speed. The transcript is supplied separately.
+Approximately 86-second, 1280×720 H.264 MP4 with British English narration generated through ElevenLabs (Alice; multilingual v2). Revised colorful motion graphics at 24 fps are rendered from editable Python source. No stock customer footage, invented dashboards or borrowed video clips are used. Display labels are deliberately brief. Motion follows a simple connected-workflow metaphor. Captions derive from word-timed transcription of the final narration, not guessed speaking speed. The transcript is supplied separately.
 
 Do not autoplay audible video. Use native controls, preload=metadata, the supplied poster and the English VTT track. Provide the transcript alongside the player. The player should remain optional; the website itself must explain the offering in text.
 
@@ -36,3 +36,7 @@ Do not autoplay audible video. Use native controls, preload=metadata, the suppli
 ## Review limits
 
 Technical validation checks audio/video presence, duration and decoding; visual keyframes should also be inspected by the website owner. Pronunciation of the brand is synthetic and should be owner-reviewed before public release. No guarantee of lead generation, savings or improved security is implied. No music is used so the narration stays clear and avoids unnecessary production cost.
+
+## Visual revision and pronunciation
+
+The narration input spells the brand phonetically as Mias, per owner instruction. All public on-screen branding, transcript and captions retain MEAIS. The tool default generated two takes; the second is used because it is the source of the final timed transcription (85.31 seconds). No further speech-generation retry was made. The revised composition alternates cobalt, navy, pale blue and mint, with coral, teal and amber accents. Scenes show an animated clock, moving task cards, software tiles, a service-house drawing, a task checklist, methodology stages, a Company Brain network, a security shield, benefit panels and a contact close. No business statistics are invented.

@@ -16,7 +16,7 @@ The methodology diagram changes with the selected phase. The homepage workflow e
 
 ## Stage 4: write, review and produce the film
 
-Completed an 85-second narrated explainer with original motion graphics, a poster, captions and transcript. Final script, storyboard, editorial review, render source and technical checks are in `video/`. The film is optional to play and does not autoplay. The text website explains the proposition independently.
+Completed an approximately 86-second narrated explainer with original motion graphics, a poster, captions and transcript. Final script, storyboard, editorial review, render source and technical checks are in `video/`. The film is optional to play and does not autoplay. The text website explains the proposition independently.
 
 ## Stage 5: validate and hand over
 

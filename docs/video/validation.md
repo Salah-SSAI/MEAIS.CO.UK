@@ -1,10 +1,18 @@
-# Media validation
+# Revised media validation
 
-- H.264 video: 1280×720, 85.000 seconds, 15 fps.
-- AAC audio: 84.799 seconds.
-- MP4 size: 2,055,215 bytes; faststart enabled.
-- Full FFmpeg decode completed without errors.
-- Poster inspected visually: readable text, layout and workflow labels.
-- Caption word timings derive from transcription of the final narration.
-- Full script and production source included.
-- No browser playback or full human listening review performed in this environment. Owner should confirm brand pronunciation and final editorial acceptance.
+{
+  "title": "MEAIS: an AI-native service house",
+  "brand": "MEAIS",
+  "brand_pronunciation": "Mias",
+  "duration_seconds": 85.625,
+  "audio_duration_seconds": 85.31,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "captions": "captions.vtt",
+  "transcript": "transcript.txt",
+  "poster": "poster.jpg",
+  "revision": "Colorful ten-scene motion film with corrected brand pronunciation"
+}
+
+Ten scene keyframes visually inspected by root and production agents; no clipping observed. Final customer-facing outcome footer: Measure the result before expanding. Captions use final narration word timings. Brand shown as MEAIS, narration input Mias. Full decode check run on final MP4. No browser playback or full subjective listening review claimed.

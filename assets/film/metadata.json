@@ -1,0 +1,14 @@
+{
+  "title": "MEAIS: an AI-native service house",
+  "brand": "MEAIS",
+  "brand_pronunciation": "Mias",
+  "duration_seconds": 85.625,
+  "audio_duration_seconds": 85.31,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "captions": "captions.vtt",
+  "transcript": "transcript.txt",
+  "poster": "poster.jpg",
+  "revision": "Colorful ten-scene motion film with corrected brand pronunciation"
+}

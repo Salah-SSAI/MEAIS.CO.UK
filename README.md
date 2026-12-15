@@ -16,7 +16,7 @@ The project contains three flagship offers, four delivery studios, four foundati
 
 ## Film
 
-`assets/film/meais-explainer.mp4` is an 85-second narrated motion-graphic explainer with poster, English VTT captions and transcript. The script, expert editorial review, storyboard, render source and technical validation are in `docs/video/`.
+`assets/film/meais-explainer.mp4` is an approximately 86-second narrated motion-graphic explainer with poster, English VTT captions and transcript. The script, expert editorial review, storyboard, render source and technical validation are in `docs/video/`.
 
 ## Hosting and review
 

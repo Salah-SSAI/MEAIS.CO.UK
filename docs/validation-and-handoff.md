@@ -7,11 +7,11 @@
 - `node --check assets/native.js`: syntax passed.
 - `node tests/check_interactions.mjs`: actual enhancement script executed against a minimal DOM adapter; workflow selection, methodology selection, local email draft creation, encoded input and clipboard failure fallback passed. This is event-logic validation, not a real-browser test.
 - `git diff --check`: passed.
-- Film: H.264 video and AAC audio; 1280×720; 85 seconds; approximately 2.06 MB. Full decode check passed during production. Poster visually inspected. Caption timing derives from the final narration transcription.
+- Initial film: H.264 video and AAC audio; 1280×720; 85 seconds. The revised film uses a new voiceover and 24 fps; current media details are recorded in `assets/film/metadata.json` and `docs/video/validation.md`. Full decode check passed during production. Poster visually inspected. Caption timing derives from the final narration transcription.
 
 ## Limits
 
-The managed environment does not expose its browser-control tool in this session. Following the Sites preview guidance, no alternative browser runner or preview server was installed to bypass that limit. Desktop/mobile visual layout, full film listening, brand pronunciation, email-app handoff and screen-reader behaviour still need human/browser review.
+The managed environment does not expose its browser-control tool in this session. Following the Sites preview guidance, no alternative browser runner or preview server was installed to bypass that limit. Desktop/mobile visual layout, full film listening, email-app handoff and screen-reader behaviour still need human/browser review.
 
 No FTP upload, production-domain change or merge into main is included. The GitHub branch is the review artifact. The existing README indicates that merging main can redeploy DigitalOcean; the referenced deployment manifest is absent from this checkout, so the platform configuration must be confirmed before release.
 
