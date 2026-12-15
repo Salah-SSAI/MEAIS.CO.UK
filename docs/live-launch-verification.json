@@ -1,0 +1,267 @@
+{
+  "release_commit": "0bddf1b9f015022f89a5b1f39bb60911ef1e2da1",
+  "origin": "https://www.meais.co.uk",
+  "html_checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/",
+      "h1": 1,
+      "title": "AI-native Services UK & MENA | MEAIS"
+    },
+    {
+      "path": "/services/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/services/",
+      "h1": 1,
+      "title": "AI-native Services: Knowledge, Agents & Delivery | MEAIS"
+    },
+    {
+      "path": "/services/company-brain/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/services/company-brain/",
+      "h1": 1,
+      "title": "Company Brain & Enterprise Knowledge | MEAIS"
+    },
+    {
+      "path": "/services/managed-ai-agents/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/services/managed-ai-agents/",
+      "h1": 1,
+      "title": "Managed AI Agent Services UK & MENA | MEAIS"
+    },
+    {
+      "path": "/services/fractional-ai-operator/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/services/fractional-ai-operator/",
+      "h1": 1,
+      "title": "Fractional AI Leadership & Operations | MEAIS"
+    },
+    {
+      "path": "/services/software-factory/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/services/software-factory/",
+      "h1": 1,
+      "title": "AI Software Development & Modernisation | MEAIS"
+    },
+    {
+      "path": "/services/design-factory/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/services/design-factory/",
+      "h1": 1,
+      "title": "AI-assisted Product & Service Design | MEAIS"
+    },
+    {
+      "path": "/services/data-factory/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/services/data-factory/",
+      "h1": 1,
+      "title": "AI Document Processing & Data Services | MEAIS"
+    },
+    {
+      "path": "/services/content-factory/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/services/content-factory/",
+      "h1": 1,
+      "title": "AI-assisted Content & Editorial Services | MEAIS"
+    },
+    {
+      "path": "/services/ai-strategy/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/services/ai-strategy/",
+      "h1": 1,
+      "title": "AI Strategy Consulting UK & MENA | MEAIS"
+    },
+    {
+      "path": "/services/systems-integration/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/services/systems-integration/",
+      "h1": 1,
+      "title": "AI Systems & Data Integration | MEAIS"
+    },
+    {
+      "path": "/services/agent-security/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/services/agent-security/",
+      "h1": 1,
+      "title": "AI Agent Security & Governance | MEAIS"
+    },
+    {
+      "path": "/services/private-ai/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/services/private-ai/",
+      "h1": 1,
+      "title": "Private & Hybrid AI Deployment | MEAIS"
+    },
+    {
+      "path": "/solutions/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/solutions/",
+      "h1": 1,
+      "title": "Business AI Workflows: Customer, Sales & Documents | MEAIS"
+    },
+    {
+      "path": "/solutions/customer-operations/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/solutions/customer-operations/",
+      "h1": 1,
+      "title": "Customer operations AI Workflow | MEAIS"
+    },
+    {
+      "path": "/solutions/sales-operations/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/solutions/sales-operations/",
+      "h1": 1,
+      "title": "Sales operations AI Workflow | MEAIS"
+    },
+    {
+      "path": "/solutions/document-operations/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/solutions/document-operations/",
+      "h1": 1,
+      "title": "Document operations AI Workflow | MEAIS"
+    },
+    {
+      "path": "/solutions/internal-knowledge/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/solutions/internal-knowledge/",
+      "h1": 1,
+      "title": "Internal knowledge AI Workflow | MEAIS"
+    },
+    {
+      "path": "/insights/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/insights/",
+      "h1": 1,
+      "title": "AI-native Service Guides & Insights | MEAIS"
+    },
+    {
+      "path": "/insights/what-is-an-ai-native-service/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/insights/what-is-an-ai-native-service/",
+      "h1": 1,
+      "title": "What is an AI-native service? | MEAIS"
+    },
+    {
+      "path": "/insights/choosing-your-first-ai-workflow/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/insights/choosing-your-first-ai-workflow/",
+      "h1": 1,
+      "title": "Choose the bottleneck before the technology | MEAIS"
+    },
+    {
+      "path": "/approach/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/approach/",
+      "h1": 1,
+      "title": "Our Methodology: Assess, Build & Operate AI | MEAIS"
+    },
+    {
+      "path": "/about/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/about/",
+      "h1": 1,
+      "title": "About MEAIS | The AI-native Service House"
+    },
+    {
+      "path": "/contact/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/contact/",
+      "h1": 1,
+      "title": "Find Your First AI Workflow | Contact MEAIS"
+    },
+    {
+      "path": "/insights/ai-native-service-film/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/insights/ai-native-service-film/",
+      "h1": 1,
+      "title": "AI-native Service House Video & Transcript | MEAIS"
+    },
+    {
+      "path": "/privacy/",
+      "status": 200,
+      "pass": true,
+      "canonical": "https://www.meais.co.uk/privacy/",
+      "h1": 1,
+      "title": "Privacy and Website Information | MEAIS"
+    }
+  ],
+  "other_checks": [
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "bytes": 69,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "bytes": 1863,
+      "content_type": "text/xml; charset=utf-8",
+      "urls": 26,
+      "all_www": true
+    },
+    {
+      "path": "/privacy.html",
+      "status": 200,
+      "bytes": 7262,
+      "content_type": "text/html; charset=utf-8",
+      "has_placeholders": false
+    },
+    {
+      "path": "/assets/film/captions.vtt",
+      "status": 200,
+      "bytes": 2143,
+      "content_type": "text/vtt; charset=utf-8"
+    },
+    {
+      "path": "/assets/measurement-config.json",
+      "status": 200,
+      "bytes": 210,
+      "content_type": "application/json",
+      "configuration": {
+        "provider": "ga4",
+        "measurement_id": "",
+        "experiment": {
+          "id": "homepage-cta-v1",
+          "enabled": false,
+          "control": "Find your first workflow",
+          "variant": "Find where AI can save time"
+        }
+      }
+    },
+    {
+      "path": "/assets/film/meais-explainer.mp4",
+      "status": 206,
+      "content_type": "video/mp4",
+      "sample_contains_ftyp": true,
+      "content_range": "bytes 0-1023/2410756"
+    }
+  ],
+  "limits": "HTTP/source checks only, cache-busting query used. No real-browser rendering or visitor conversion results."
+}

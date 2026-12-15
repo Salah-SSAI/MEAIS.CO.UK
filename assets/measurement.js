@@ -16,17 +16,18 @@
   const read = key => { try { return localStorage.getItem(key); } catch { return null; } };
   const save = (key, value) => { try { localStorage.setItem(key, value); } catch {} };
   const supported = config => config.provider === 'ga4' && /^G-[A-Z0-9]+$/.test(config.measurement_id || '');
+  const referringOrigin = () => { try { return new URL(document.referrer).origin; } catch { return ''; } };
 
   function load(config) {
     if (state.active) return;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
-    // No query strings, fragments, referrers, form values or user-provided content are sent by this code.
+    // Referrer origin only: no query strings, fragments, referrer paths, form values or user content.
     window.gtag('js', new Date());
     window.gtag('config', config.measurement_id, {
       send_page_view: false,
       page_location: window.location.origin + window.location.pathname,
-      page_referrer: '',
+      page_referrer: referringOrigin(),
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
@@ -35,6 +36,11 @@
     script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(config.measurement_id);
     document.head.appendChild(script);
     state.active = true;
+    window.gtag('event', 'page_view', {
+      page_title: document.title,
+      page_location: window.location.origin + window.location.pathname,
+      page_referrer: referringOrigin()
+    });
     if (config.experiment?.enabled && config.experiment.id === 'homepage-cta-v1') {
       state.experiment = config.experiment.id;
       const key = 'meais-ab-' + state.experiment;
