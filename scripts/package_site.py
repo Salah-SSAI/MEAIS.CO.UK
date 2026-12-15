@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 manifest = json.loads((ROOT / 'content/page-manifest.json').read_text())
-files = {ROOT / path for path in ['robots.txt', 'sitemap.xml', 'llms.txt', 'assets/native.css', 'assets/native.js', 'assets/meais-logo.svg', 'assets/diagrams/methodology.svg']}
+files = {ROOT / path for path in ['robots.txt', 'sitemap.xml', 'llms.txt', 'assets/native.css', 'assets/native.js', 'assets/measurement.js', 'assets/measurement-config.json', 'privacy.html', 'assets/meais-logo.svg', 'assets/diagrams/methodology.svg']}
 for page in manifest:
     files.add(ROOT / page['path'].strip('/') / 'index.html' if page['path'] != '/' else ROOT / 'index.html')
 files.update(p for p in (ROOT / 'assets/film').iterdir() if p.is_file())
@@ -13,5 +13,5 @@ archive_path = ROOT.parent / 'MEAIS-AI-Native-Website.zip'
 with zipfile.ZipFile(archive_path, 'w', zipfile.ZIP_DEFLATED) as archive:
     for file in sorted(files):
         archive.write(file, file.relative_to(ROOT))
-    archive.writestr('UPLOAD-INSTRUCTIONS.txt', 'Review the proposed website before public release. Back up the live site and upload the contents to the static hosting document root, keeping folder paths intact. Canonical host: https://meais.co.uk. The enquiry helper prepares an email locally and does not submit to a backend. Complete the company privacy notice before launch. Source, content review and research are in the GitHub review branch.\n')
+    archive.writestr('UPLOAD-INSTRUCTIONS.txt', 'Review the proposed website before public release. Back up the live site and upload the contents to the static hosting document root, keeping folder paths intact. Canonical host: https://www.meais.co.uk. The enquiry helper prepares an email locally and does not submit to a backend. Complete the company privacy notice before launch. Source, content review and research are in the GitHub review branch.\n')
 print(f'Packaged {len(files)} public files: {archive_path}')

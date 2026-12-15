@@ -58,6 +58,7 @@
       document.getElementById('email-link').href = 'mailto:salah@meais.co.uk?subject=' + encodeURIComponent('AI workflow enquiry: ' + data.get('interest')) + '&body=' + encodeURIComponent(body);
       output.focus();
       document.getElementById('enquiry-status').textContent = 'Your email draft is ready below. Nothing has been sent.';
+      window.meaisTrack?.('email_draft_prepared');
     });
     document.getElementById('copy-email').addEventListener('click', async () => {
       const draft = document.getElementById('email-draft');

@@ -4,30 +4,31 @@ The AI-native service house for organisations in the UK and MENA.
 
 Contact: salah@meais.co.uk
 
-- [MEAIS | The AI-native Service House](https://meais.co.uk/): Find the work slowing your business down. MEAIS builds connected knowledge, managed AI agents and business software, with people accountable for the result.
-- [AI-native Services: Knowledge, Agents & Delivery | MEAIS](https://meais.co.uk/services/): Explore Company Brain, Managed AI Agents, Fractional AI Operator and the delivery studios and foundations that support them.
-- [Company Brain | AI-native Services | MEAIS](https://meais.co.uk/services/company-brain/): Give your team a dependable way to find and use approved company information, with source references and access boundaries.
-- [Managed AI Agents | AI-native Services | MEAIS](https://meais.co.uk/services/managed-ai-agents/): Design, connect and operate agents for repeatable business tasks, with defined permissions, review steps and ongoing evaluation.
-- [Fractional AI Operator | AI-native Services | MEAIS](https://meais.co.uk/services/fractional-ai-operator/): Bring direction, delivery coordination and ongoing review together without assuming you need to build a full internal AI function first.
-- [Software Factory | AI-native Services | MEAIS](https://meais.co.uk/services/software-factory/): Create and modernise applications, internal tools and AI features through an engineering process supported by AI.
-- [Design Factory | AI-native Services | MEAIS](https://meais.co.uk/services/design-factory/): Shape service journeys, interfaces and prototypes so the value is clear before a larger build begins.
-- [Data Factory | AI-native Services | MEAIS](https://meais.co.uk/services/data-factory/): Organise documents, data flows and quality checks so AI systems can use information with a clear purpose and owner.
-- [Content Factory | AI-native Services | MEAIS](https://meais.co.uk/services/content-factory/): Build a repeatable content process from research and briefs through original drafts, expert review and publication.
-- [AI Strategy & Opportunity | AI-native Services | MEAIS](https://meais.co.uk/services/ai-strategy/): Identify a practical starting point, assess readiness and define what a worthwhile result would look like.
-- [Data & Systems Integration | AI-native Services | MEAIS](https://meais.co.uk/services/systems-integration/): Link approved business information, APIs and workflows with identity, permissions and failure handling considered from the start.
-- [Agent Security & Governance | AI-native Services | MEAIS](https://meais.co.uk/services/agent-security/): Define agent identities, permissions, execution boundaries, evaluation and human approval around the actual business risk.
-- [Private & Hybrid AI | AI-native Services | MEAIS](https://meais.co.uk/services/private-ai/): Assess model and hosting options against the information, integration, residency and operational requirements of your use case.
-- [Business AI Workflows: Customer, Sales & Documents | MEAIS](https://meais.co.uk/solutions/): Explore illustrative AI workflows for customer cases, sales preparation, documents and internal knowledge, with human approval and defined access.
-- [Customer operations AI Workflow | MEAIS](https://meais.co.uk/solutions/customer-operations/): Bring the case history, approved guidance and next action into one reviewable workflow.
-- [Sales operations AI Workflow | MEAIS](https://meais.co.uk/solutions/sales-operations/): Help the team prepare relevant account context and follow-up drafts without losing control of what gets sent.
-- [Document operations AI Workflow | MEAIS](https://meais.co.uk/solutions/document-operations/): Extract the fields that matter, highlight exceptions and prepare a reviewable record for the next system.
-- [Internal knowledge AI Workflow | MEAIS](https://meais.co.uk/solutions/internal-knowledge/): Make approved policies and operating knowledge easier to retrieve, with references people can check.
-- [AI-native Service Guides & Insights | MEAIS](https://meais.co.uk/insights/): Read practical guides to AI-native services, choosing a first workflow, evaluating value and keeping people accountable.
-- [What is an AI-native service? | MEAIS](https://meais.co.uk/insights/what-is-an-ai-native-service/): A practical explanation of how people, agents and software combine to deliver an ongoing business service.
-- [Choose the bottleneck before the technology | MEAIS](https://meais.co.uk/insights/choosing-your-first-ai-workflow/): How to choose a first AI workflow that is meaningful, testable and bounded enough to evaluate.
-- [Our Methodology: Assess, Build & Operate AI | MEAIS](https://meais.co.uk/approach/): Explore how MEAIS assesses a bottleneck, proves a workflow, connects it with control and operates it with measurable review.
-- [About MEAIS | The AI-native Service House](https://meais.co.uk/about/): Meet the MEAIS approach: a London-based AI-native service house connecting strategy, knowledge, agents, software and operation for UK and MENA organisations.
-- [Find Your First AI Workflow | Contact MEAIS](https://meais.co.uk/contact/): Tell MEAIS about the task that slows your team down. Discuss an AI opportunity, Company Brain, managed agents or an operating engagement.
-- [AI-native Service House Video & Transcript | MEAIS](https://meais.co.uk/insights/ai-native-service-film/): Watch the MEAIS explainer and read its transcript: the business problems, value and operating model behind an AI-native service house.
+- [AI-native Services UK & MENA | MEAIS](https://www.meais.co.uk/): Find the work slowing your business down. MEAIS builds connected knowledge, managed AI agents and business software, with people accountable for the result.
+- [AI-native Services: Knowledge, Agents & Delivery | MEAIS](https://www.meais.co.uk/services/): Explore Company Brain, Managed AI Agents, Fractional AI Operator and the delivery studios and foundations that support them.
+- [Company Brain & Enterprise Knowledge | MEAIS](https://www.meais.co.uk/services/company-brain/): Give your team a dependable way to find and use approved company information, with source references and access boundaries.
+- [Managed AI Agent Services UK & MENA | MEAIS](https://www.meais.co.uk/services/managed-ai-agents/): Design, connect and operate agents for repeatable business tasks, with defined permissions, review steps and ongoing evaluation.
+- [Fractional AI Leadership & Operations | MEAIS](https://www.meais.co.uk/services/fractional-ai-operator/): Bring direction, delivery coordination and ongoing review together without assuming you need to build a full internal AI function first.
+- [AI Software Development & Modernisation | MEAIS](https://www.meais.co.uk/services/software-factory/): Create and modernise applications, internal tools and AI features through an engineering process supported by AI.
+- [AI-assisted Product & Service Design | MEAIS](https://www.meais.co.uk/services/design-factory/): Shape service journeys, interfaces and prototypes so the value is clear before a larger build begins.
+- [AI Document Processing & Data Services | MEAIS](https://www.meais.co.uk/services/data-factory/): Organise documents, data flows and quality checks so AI systems can use information with a clear purpose and owner.
+- [AI-assisted Content & Editorial Services | MEAIS](https://www.meais.co.uk/services/content-factory/): Build a repeatable content process from research and briefs through original drafts, expert review and publication.
+- [AI Strategy Consulting UK & MENA | MEAIS](https://www.meais.co.uk/services/ai-strategy/): Identify a practical starting point, assess readiness and define what a worthwhile result would look like.
+- [AI Systems & Data Integration | MEAIS](https://www.meais.co.uk/services/systems-integration/): Link approved business information, APIs and workflows with identity, permissions and failure handling considered from the start.
+- [AI Agent Security & Governance | MEAIS](https://www.meais.co.uk/services/agent-security/): Define agent identities, permissions, execution boundaries, evaluation and human approval around the actual business risk.
+- [Private & Hybrid AI Deployment | MEAIS](https://www.meais.co.uk/services/private-ai/): Assess model and hosting options against the information, integration, residency and operational requirements of your use case.
+- [Business AI Workflows: Customer, Sales & Documents | MEAIS](https://www.meais.co.uk/solutions/): Explore illustrative AI workflows for customer cases, sales preparation, documents and internal knowledge, with human approval and defined access.
+- [Customer operations AI Workflow | MEAIS](https://www.meais.co.uk/solutions/customer-operations/): Bring the case history, approved guidance and next action into one reviewable workflow.
+- [Sales operations AI Workflow | MEAIS](https://www.meais.co.uk/solutions/sales-operations/): Help the team prepare relevant account context and follow-up drafts without losing control of what gets sent.
+- [Document operations AI Workflow | MEAIS](https://www.meais.co.uk/solutions/document-operations/): Extract the fields that matter, highlight exceptions and prepare a reviewable record for the next system.
+- [Internal knowledge AI Workflow | MEAIS](https://www.meais.co.uk/solutions/internal-knowledge/): Make approved policies and operating knowledge easier to retrieve, with references people can check.
+- [AI-native Service Guides & Insights | MEAIS](https://www.meais.co.uk/insights/): Read practical guides to AI-native services, choosing a first workflow, evaluating value and keeping people accountable.
+- [What is an AI-native service? | MEAIS](https://www.meais.co.uk/insights/what-is-an-ai-native-service/): A practical explanation of how people, agents and software combine to deliver an ongoing business service.
+- [Choose the bottleneck before the technology | MEAIS](https://www.meais.co.uk/insights/choosing-your-first-ai-workflow/): How to choose a first AI workflow that is meaningful, testable and bounded enough to evaluate.
+- [Our Methodology: Assess, Build & Operate AI | MEAIS](https://www.meais.co.uk/approach/): Explore how MEAIS assesses a bottleneck, proves a workflow, connects it with control and operates it with measurable review.
+- [About MEAIS | The AI-native Service House](https://www.meais.co.uk/about/): Meet the MEAIS approach: a London-based AI-native service house connecting strategy, knowledge, agents, software and operation for UK and MENA organisations.
+- [Find Your First AI Workflow | Contact MEAIS](https://www.meais.co.uk/contact/): Tell MEAIS about the task that slows your team down. Discuss an AI opportunity, Company Brain, managed agents or an operating engagement.
+- [AI-native Service House Video & Transcript | MEAIS](https://www.meais.co.uk/insights/ai-native-service-film/): Watch the MEAIS explainer and read its transcript: the business problems, value and operating model behind an AI-native service house.
+- [Privacy and Website Information | MEAIS](https://www.meais.co.uk/privacy/): How the MEAIS website prepares enquiry drafts locally, handles optional analytics choices and provides a contact for information requests.
 
 This navigation file is optional; it does not guarantee search visibility or AI citations.

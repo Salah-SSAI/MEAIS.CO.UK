@@ -26,7 +26,7 @@ const diagramNodes = methods.map(() => new Element());
 let fields = new Map([['name','A visitor'],['workflow','<script>alert(1)</script>'],['systems','CRM'],['outcome','Less correction effort'],['interest','Build a Company Brain']]);
 ids['enquiry-form'].reportValidity = () => true;
 const document = { getElementById: id => ids[id], querySelectorAll: selector => ({'[data-workflow]':workflowButtons,'[data-method]':methodButtons,'[data-diagram-step]':diagramNodes}[selector] || []) };
-const context = vm.createContext({ document, FormData: class { get(k) {return fields.get(k);} }, navigator: {clipboard:{writeText:async () => {throw new Error('Unavailable');}}}, encodeURIComponent });
+const context = vm.createContext({ document, window:{}, FormData: class { get(k) {return fields.get(k);} }, navigator: {clipboard:{writeText:async () => {throw new Error('Unavailable');}}}, encodeURIComponent });
 vm.runInContext(fs.readFileSync('assets/native.js','utf8'), context);
 
 workflowButtons[2].listeners.click();
