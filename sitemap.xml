@@ -1,19 +1,2 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://meais.co.uk/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://meais.co.uk/assets/meais-enterprise-profile.pdf</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://meais.co.uk/privacy.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.2</priority>
-  </url>
-</urlset>
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://meais.co.uk/</loc></url><url><loc>https://meais.co.uk/services/</loc></url><url><loc>https://meais.co.uk/services/company-brain/</loc></url><url><loc>https://meais.co.uk/services/managed-ai-agents/</loc></url><url><loc>https://meais.co.uk/services/fractional-ai-operator/</loc></url><url><loc>https://meais.co.uk/services/software-factory/</loc></url><url><loc>https://meais.co.uk/services/design-factory/</loc></url><url><loc>https://meais.co.uk/services/data-factory/</loc></url><url><loc>https://meais.co.uk/services/content-factory/</loc></url><url><loc>https://meais.co.uk/services/ai-strategy/</loc></url><url><loc>https://meais.co.uk/services/systems-integration/</loc></url><url><loc>https://meais.co.uk/services/agent-security/</loc></url><url><loc>https://meais.co.uk/services/private-ai/</loc></url><url><loc>https://meais.co.uk/solutions/</loc></url><url><loc>https://meais.co.uk/solutions/customer-operations/</loc></url><url><loc>https://meais.co.uk/solutions/sales-operations/</loc></url><url><loc>https://meais.co.uk/solutions/document-operations/</loc></url><url><loc>https://meais.co.uk/solutions/internal-knowledge/</loc></url><url><loc>https://meais.co.uk/insights/</loc></url><url><loc>https://meais.co.uk/insights/what-is-an-ai-native-service/</loc></url><url><loc>https://meais.co.uk/insights/choosing-your-first-ai-workflow/</loc></url><url><loc>https://meais.co.uk/approach/</loc></url><url><loc>https://meais.co.uk/about/</loc></url><url><loc>https://meais.co.uk/contact/</loc></url><url><loc>https://meais.co.uk/insights/ai-native-service-film/</loc></url></urlset>

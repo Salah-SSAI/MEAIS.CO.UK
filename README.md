@@ -1,14 +1,31 @@
-# MEAIS website (miaz)
+# MEAIS: the AI-native service house
 
-Static website for MEAIS (MEA IS LTD). No build step: the files in this folder are served as they are.
+A 25-page static website for MEAIS / MEA IS LTD. The generated files are ready to serve directly; Python is needed only when editing and regenerating content. No Node dependencies or third-party browser scripts are needed for the site.
 
-## Hosting
-DigitalOcean App Platform, static site, set up from `.do/app.yaml`. Every change merged into `main` redeploys automatically.
+## Edit and check
 
-## Domain
-meais.co.uk (and www.meais.co.uk). Point DNS at the DigitalOcean app as DigitalOcean shows after the domain is added.
+```sh
+python scripts/build_site.py
+python tests/check_site.py
+node --check assets/native.js
+```
 
-## Known gaps
-- `assets/hero-workspace.mp4` (hero background video) is referenced but not included; the still image `hero-workspace.jpg` shows instead.
-- Site addresses use https://meais.co.uk; contact email stays sales@mea-is.com.
-- privacy.html still has TODO placeholders (company number, postcode).
+Edit `content/services.json`, `content/solutions.json` and `content/insights.json` for the main content. Shared templates and other page copy live in `scripts/build_site.py`. The visual system is in `assets/native.css`; progressive enhancement is in `assets/native.js`.
+
+The project contains three flagship offers, four delivery studios, four foundation services, four illustrative workflows, an interactive methodology, insights and a local email-draft enquiry helper. No form data is submitted to a website backend.
+
+## Film
+
+`assets/film/meais-explainer.mp4` is an 85-second narrated motion-graphic explainer with poster, English VTT captions and transcript. The script, expert editorial review, storyboard, render source and technical validation are in `docs/video/`.
+
+## Hosting and review
+
+The earlier README says merges to `main` redeploy on DigitalOcean. Keep the redesign on its review branch until approved. The referenced `.do/app.yaml` is not present in this checkout, so check actual platform settings before merging. Generated routes use directories with `index.html`; the canonical host remains `https://meais.co.uk`, and contact follows the current source at `salah@meais.co.uk`.
+
+Do not point deployment at `docs`, `content` or `scripts`. Serve the generated website routes and referenced public assets. These directories contain source and review notes rather than visitor-facing pages.
+
+## Before public release
+
+Read `docs/project-plan.md`, `docs/brand-and-content-strategy.md` and `docs/research-and-claims.md`. Confirm proposed service scope and ownership, review film playback and brand pronunciation, and check layout and interactions in a real browser. Finish the pre-existing `privacy.html` placeholders with actual company information and practices. The new site does not link that incomplete notice as a finished legal document.
+
+The site contains no fabricated client results, savings figures, certifications or partnership claims. Search ranking, AI citations, cost savings and conversions must be measured; they are not guaranteed.
