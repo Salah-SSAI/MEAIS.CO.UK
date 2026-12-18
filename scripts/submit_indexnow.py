@@ -18,7 +18,8 @@ payload=json.dumps({'host':config['host'],'key':key,'keyLocation':location,'urlL
 request=urllib.request.Request('https://api.indexnow.org/indexnow',data=payload,headers={'Content-Type':'application/json; charset=utf-8'},method='POST')
 try:
     with urllib.request.urlopen(request,timeout=30) as response:
-        result={'checked_at':datetime.now(timezone.utc).isoformat(),'status':response.status,'urls_submitted':len(urls),'meaning':'Submission received; this does not establish crawling, indexing, ranking or visits.'}
+        meaning = 'Submission accepted; ownership validation is pending. This does not establish indexing or visits.' if response.status == 202 else 'Submission received; this does not establish crawling, indexing, ranking or visits.'
+        result={'checked_at':datetime.now(timezone.utc).isoformat(),'status':response.status,'urls_submitted':len(urls),'meaning':meaning}
 except urllib.error.HTTPError as error:
     result={'checked_at':datetime.now(timezone.utc).isoformat(),'status':error.code,'urls_submitted':0,'error':error.read().decode(errors='replace')[:1000]}
 (ROOT/'docs/indexnow-submission.json').write_text(json.dumps(result,indent=2)+'\n')

@@ -11,6 +11,12 @@ The owner approved adding the new AI-only service and asked for creative placeme
 - Added a specific contact-form topic and preserved the local email-draft behaviour. The page also offers direct email for visitors who prefer it.
 - Prepared a launch marketing kit with social/email drafts and campaign links. No third-party message or advertising spend was executed.
 
+## Live verification and discovery
+
+The new homepage section, service page, guide, PDF and 28-URL sitemap returned HTTP 200 after deployment. The service's email route was verified by decoding the hosting edge's protected email link; its email-decoder script is present. This is source/delivery validation, not an actual sent enquiry or full browser test.
+
+Using the [IndexNow protocol](https://www.indexnow.org/documentation), the site's root ownership file was published and verified before notifying the service of 29 URLs (28 pages and the PDF). The endpoint returned **202 Accepted**: validation is pending. This is a discovery notification, not proof of crawling, indexing, ranking or additional traffic. The response record is in `indexnow-submission.json`.
+
 ## Visitor-count investigation
 
 For the last fourteen complete UTC dates, the requested window is **4–17 December 2026**. The site's current measurement ID is empty, and no GA4 reporting connector is connected here. DigitalOcean App Platform tools became available, but account access returned a reauthentication-required error after the prompted retry. No verified visitor count was obtained.
