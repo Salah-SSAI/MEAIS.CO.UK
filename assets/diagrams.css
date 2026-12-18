@@ -15,3 +15,11 @@
 .brand{font-weight:650}@media(min-width:1101px) and (max-width:1150px){.hero h1{font-size:3.9rem}}
 
 .hero-grid{align-items:start}.hero-grid>div:first-child{padding-top:36px}.hero .diagram-caption{min-height:0}@media(max-width:1100px){.hero-grid>div:first-child{padding-top:0}}
+
+/* Full-page editorial diagrams share geometry, with a distinct story per route. */
+.page-explainer{padding-block:64px;background:linear-gradient(140deg,#f8fafb,#eef3f5)}
+.page-explainer>.wrap{max-width:1060px}.page-explainer .bespoke-diagram{box-shadow:0 24px 70px #15334b08;border:1px solid #d8e2e6}
+.page-explainer .diagram-canvas{max-width:900px;margin-inline:auto}.page-explainer .diagram-caption{min-height:0}
+@media(max-width:600px){.diagram-mobile .mobile-node-mark{animation:mobile-glow 4s ease-in-out infinite}.bespoke-diagram[data-paused="true"] .mobile-node-mark{animation-play-state:paused}}
+@keyframes mobile-glow{50%{box-shadow:0 0 0 8px #ba995925}}
+@media(prefers-reduced-motion:reduce){.diagram-mobile .mobile-node-mark{animation:none!important}}

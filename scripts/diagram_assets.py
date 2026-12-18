@@ -107,9 +107,9 @@ def method_svg():
  svg+=text(570,272,'Measure · review · refine','svg-note','middle')+'</svg>'
  return svg
 
-def render_diagram(kind,dark=False):
+def render_diagram(kind,dark=False,svg=None):
  story=STORIES[kind];identifier='meais-'+kind;stage=story['default']
- svg={'system':system_svg,'knowledge':knowledge_svg,'stack':stack_svg}[kind](dark)
+ if svg is None: svg={'system':system_svg,'knowledge':knowledge_svg,'stack':stack_svg}[kind](dark)
  controls=''.join(f'<button type="button" class="diagram-step" data-diagram-select="{i}" aria-pressed="{str(i==stage).lower()}" aria-controls="{identifier}-caption">{E(step[0])}</button>' for i,step in enumerate(story['steps']))
  mobile='<ol class="diagram-mobile" aria-label="Diagram stages">'+''.join(f'<li data-node="{i}"><span class="mobile-node-mark" aria-hidden="true"></span><strong>{E(step[0])}</strong><span>{E(step[1])}</span></li>' for i,step in enumerate(story['steps']))+'</ol>'
  return f'''<section class="bespoke-diagram {'diagram-dark' if dark else 'diagram-light'}" data-diagram="{kind}" data-stage="{stage}" aria-label="{E(story['title'])}"><div class="diagram-heading"><p class="diagram-kicker">{E(story['eyebrow'])}</p><h2>{E(story['title'])}</h2></div><div class="diagram-controls" role="group" aria-label="Explore diagram stages">{controls}</div><div class="diagram-canvas">{svg}</div>{mobile}<div class="diagram-caption" id="{identifier}-caption"><p class="caption-label" data-diagram-label>{E(story['steps'][stage][0])}</p><h3 data-diagram-title>{E(story['steps'][stage][1])}</h3><p data-diagram-copy>{E(story['steps'][stage][2])}</p></div><div class="diagram-toolbar"><span>Illustrative service design</span><button type="button" class="diagram-pause" aria-pressed="false">Pause motion</button></div><script type="application/json" class="diagram-story">{json.dumps(story).replace('<',chr(92)+'u003c')}</script></section>'''
