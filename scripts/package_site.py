@@ -9,6 +9,9 @@ files = {ROOT / path for path in ['robots.txt', 'sitemap.xml', 'llms.txt', 'asse
 for page in manifest:
     files.add(ROOT / page['path'].strip('/') / 'index.html' if page['path'] != '/' else ROOT / 'index.html')
 files.update(p for p in (ROOT / 'assets/film').iterdir() if p.is_file())
+files.update(p for p in (ROOT / 'assets/fonts').iterdir() if p.is_file())
+files.update(p for p in (ROOT / 'assets/diagrams').iterdir() if p.is_file())
+files.update([ROOT/'assets/diagrams.css',ROOT/'assets/diagrams.js'])
 files.update(p for p in (ROOT / 'assets/resources').iterdir() if p.is_file())
 indexnow=ROOT/'content/indexnow-config.json'
 if indexnow.exists(): files.add(ROOT/json.loads(indexnow.read_text())['key_file'])

@@ -37,3 +37,7 @@ The main branch is authorised for publication. `assets/measurement-config.json` 
 ## Open-source AI setup service
 
 The approved service is sourced from `content/open-source-ai-service.json` and linked from the homepage, Foundations and related services. `content/ai-setup-checklist.json` supplies the supporting guide. Run `python scripts/build_ai_checklist.py` to regenerate the public PDF (requires reportlab); the checked-in PDF is served directly. See `docs/ai-setup-marketing-kit.md` for prepared launch copy and measurement limits.
+
+## Bespoke diagrams and typography
+
+`assets/diagrams.css` and `assets/diagrams.js` provide the visual refinements and progressive diagram interactions. Editable SVG source is in `scripts/diagram_assets.py`; the normal site build exports the standalone SVG files. Fonts are self-hosted in `assets/fonts` with OFL notices. Run `node tests/check_diagrams.mjs` for motion and interaction checks. See `docs/bespoke-diagram-design.md` for placements, responsive behaviour and verification limits.

@@ -67,6 +67,9 @@ if len({x['description'] for x in manifest})!=len(manifest):errors.append('Dupli
 sitemap=ET.parse(ROOT/'sitemap.xml')
 locations={x.text for x in sitemap.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
 if locations!={x['canonical'] for x in manifest}:errors.append('Sitemap differs from generated pages')
+for asset in (ROOT/'assets/diagrams').glob('*.svg'):
+    try: ET.parse(asset)
+    except ET.ParseError as error:errors.append(str(asset)+': invalid SVG XML '+str(error))
 if errors:
     raise SystemExit('\n'.join(errors))
 print(f'PASS: {len(manifest)} pages; local links, fragments, unique metadata, one H1, structured JSON, controls, captions and sitemap consistency.')
