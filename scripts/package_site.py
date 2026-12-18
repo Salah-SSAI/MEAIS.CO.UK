@@ -9,6 +9,7 @@ files = {ROOT / path for path in ['robots.txt', 'sitemap.xml', 'llms.txt', 'asse
 for page in manifest:
     files.add(ROOT / page['path'].strip('/') / 'index.html' if page['path'] != '/' else ROOT / 'index.html')
 files.update(p for p in (ROOT / 'assets/film').iterdir() if p.is_file())
+files.update(p for p in (ROOT / 'assets/resources').iterdir() if p.is_file())
 archive_path = ROOT.parent / 'MEAIS-AI-Native-Website.zip'
 with zipfile.ZipFile(archive_path, 'w', zipfile.ZIP_DEFLATED) as archive:
     for file in sorted(files):

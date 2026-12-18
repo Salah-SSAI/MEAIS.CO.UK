@@ -1,0 +1,40 @@
+{
+  "slug": "open-source-ai-setup-support",
+  "name": "Open-Source AI Setup & Support",
+  "group": "Foundations",
+  "tagline": "We install it. Configure it. Help you keep it running.",
+  "summary": "Get AI models and applications installed, configured and supported on suitable local hardware, your server or an agreed cloud environment.",
+  "pain": "You have found the AI tool. Getting the model, hardware, access settings and updates working together is another job entirely.",
+  "intro": "MEAIS helps businesses select, install, configure and support AI models and applications. Start with one clear use case and a setup your team can understand and operate, with access controls, testing and handover considered from the beginning.",
+  "sections": [
+    ["Spend less time assembling the tools", "An installation guide does not tell you which model fits the workload, whether the machine has enough memory, or who will fix the system after an update. We turn those questions into a defined deployment plan. The aim is less time troubleshooting, clearer running costs and more control. Hardware, hosting, maintenance and support still have a cost; we compare the complete setup before recommending it."],
+    ["Choose a setup that fits the job", "We review the task, expected users, available hardware and data requirements. The agreed stack can include local models, a private AI assistant, document and knowledge tools, a model-serving endpoint or a suitable speech/transcription component. We assess compatibility and licences for the selected versions. Downloadable model weights do not automatically carry the same rights as open-source software."],
+    ["Install and connect the AI components", "The installation can cover the model runtime, selected model files, container environment, interface and supporting AI services. GPU or driver configuration is included where it is necessary for the scoped AI deployment. Tools such as Ollama, vLLM and llama.cpp are examples to assess, not a promise to support every release. Open WebUI is a possible interface subject to its applicable licence and branding terms."],
+    ["Configure access and operating controls", "Depending on the selected software and agreed scope, we configure supported user access, authentication, network exposure, credentials, storage, logging, backups and update settings. A local installation is not secure automatically. External APIs, telemetry, integrations and backup locations need to be checked before promising where data stays."],
+    ["Test it and hand it over", "We test representative tasks, response time, resource use and restart behaviour. Where backups are included, restoration belongs in the plan too. The handover records installed components and versions, operating instructions, test results, limitations and escalation contacts. Credentials are handled separately from ordinary documentation."],
+    ["Keep it supported", "An ongoing agreement can cover troubleshooting, planned updates, configuration changes, model changes and performance review. Supported versions, maintenance windows, response expectations and hosting responsibility are agreed explicitly. There is no automatic round-the-clock support or uptime promise."],
+    ["Focused on AI systems", "The service covers the AI models, applications and supporting components in your scope. General desktop support, routine business-software installation and broad IT management are outside this offer. Custom application development, larger integrations, model training and infrastructure procurement can be scoped separately when needed."]
+  ],
+  "outputs": ["AI component, version and model inventory", "Deployment and access configuration", "Task-based checks and known limitations", "Operating and recovery instructions", "Team handover", "Agreed support and update plan"],
+  "measures": ["Suitability for the intended task", "Response time and resource use", "Time spent troubleshooting and maintaining the stack"],
+  "engagements": [
+    ["New AI setup", "Assess suitability, install the agreed stack, test the use case and hand over the installation."],
+    ["Existing setup review", "Review an unreliable or unclear installation and propose the changes worth making before remediation."],
+    ["Ongoing AI support", "Agree covered components, support hours, escalation and planned maintenance for an existing deployment."]
+  ],
+  "faqs": [
+    ["Can you install a model on our own computer or server?", "Where the hardware, operating system, model licence and intended task are suitable, yes. We assess memory, processing needs and expected usage first. Some workloads need different hardware or a hosted option."],
+    ["Which software do you work with?", "The service can assess tools such as Ollama, vLLM and llama.cpp, alongside suitable interfaces and AI applications. Supported components and versions are agreed for the engagement; these examples do not imply a vendor partnership."],
+    ["Can we use Open WebUI?", "It is one possible self-hosted interface, subject to compatibility and its applicable licence, including branding terms. We review the actual version and intended use."],
+    ["Is open-source AI free to run?", "Not necessarily. Software and model licences vary, and hardware, cloud, storage, electricity and support can still cost money. We assess the complete operating cost rather than treating a free download as a free service."],
+    ["Will our data stay inside our business?", "That depends on the design. A fully local workflow may be possible, but APIs, integrations, telemetry, updates and backups also need review. We document the intended data flows and controls."],
+    ["Do we need a GPU?", "It depends on the model, task, response-time target and number of users. Some smaller workloads can run on a CPU or suitable personal computer; others need GPU resources. We assess requirements before recommending hardware."],
+    ["Can you fix an installation someone else built?", "An initial review can establish the current components, access, licences and problem. Remediation and ongoing support are then scoped around what is found, without a universal repair price."],
+    ["Do you provide round-the-clock support?", "Support hours and response commitments depend on the agreement. There is no automatic 24-hour support or uptime promise."]
+  ],
+  "related": ["private-ai", "company-brain", "agent-security"],
+  "cta_label": "Discuss your AI setup",
+  "cta_url": "/contact/?service=open-source-ai",
+  "email_cta": "mailto:salah@meais.co.uk?subject=Open-source%20AI%20setup%20and%20support",
+  "resource_path": "/insights/open-source-ai-deployment-checklist/"
+}

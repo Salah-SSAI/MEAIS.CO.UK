@@ -17,16 +17,29 @@
   const save = (key, value) => { try { localStorage.setItem(key, value); } catch {} };
   const supported = config => config.provider === 'ga4' && /^G-[A-Z0-9]+$/.test(config.measurement_id || '');
   const referringOrigin = () => { try { return new URL(document.referrer).origin; } catch { return ''; } };
+  const pageLocation = () => {
+    const clean = new URL(window.location.origin + window.location.pathname);
+    const current = new URL(window.location.origin + window.location.pathname + (window.location.search || ''));
+    const source = current.searchParams.get('utm_source');
+    const medium = current.searchParams.get('utm_medium');
+    if (current.searchParams.get('utm_campaign') === 'opensource_ai_setup' &&
+        ['linkedin','newsletter','partner'].includes(source) && ['organic_social','email','referral'].includes(medium)) {
+      clean.searchParams.set('utm_source', source);
+      clean.searchParams.set('utm_medium', medium);
+      clean.searchParams.set('utm_campaign', 'opensource_ai_setup');
+    }
+    return clean.href;
+  };
 
   function load(config) {
     if (state.active) return;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
-    // Referrer origin only: no query strings, fragments, referrer paths, form values or user content.
+    // Referrer origin and allowlisted campaign tags only; no arbitrary query values or enquiry content.
     window.gtag('js', new Date());
     window.gtag('config', config.measurement_id, {
       send_page_view: false,
-      page_location: window.location.origin + window.location.pathname,
+      page_location: pageLocation(),
       page_referrer: referringOrigin(),
       allow_google_signals: false,
       allow_ad_personalization_signals: false
@@ -38,7 +51,7 @@
     state.active = true;
     window.gtag('event', 'page_view', {
       page_title: document.title,
-      page_location: window.location.origin + window.location.pathname,
+      page_location: pageLocation(),
       page_referrer: referringOrigin()
     });
     if (config.experiment?.enabled && config.experiment.id === 'homepage-cta-v1') {

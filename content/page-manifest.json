@@ -78,6 +78,12 @@
     "canonical": "https://www.meais.co.uk/services/private-ai/"
   },
   {
+    "path": "/services/open-source-ai-setup-support/",
+    "title": "Open-Source AI Installation & Support | MEAIS",
+    "description": "Get AI models and applications installed, configured and supported on suitable local hardware, your server or an agreed cloud environment.",
+    "canonical": "https://www.meais.co.uk/services/open-source-ai-setup-support/"
+  },
+  {
     "path": "/solutions/",
     "title": "Business AI Workflows: Customer, Sales & Documents | MEAIS",
     "description": "Explore illustrative AI workflows for customer cases, sales preparation, documents and internal knowledge, with human approval and defined access.",
@@ -124,6 +130,12 @@
     "title": "Choose the bottleneck before the technology | MEAIS",
     "description": "How to choose a first AI workflow that is meaningful, testable and bounded enough to evaluate.",
     "canonical": "https://www.meais.co.uk/insights/choosing-your-first-ai-workflow/"
+  },
+  {
+    "path": "/insights/open-source-ai-deployment-checklist/",
+    "title": "Local AI Deployment Checklist for Business | MEAIS",
+    "description": "Check workload, hardware, model licences, access, cost and maintenance before installing an open-source AI stack for your business.",
+    "canonical": "https://www.meais.co.uk/insights/open-source-ai-deployment-checklist/"
   },
   {
     "path": "/approach/",

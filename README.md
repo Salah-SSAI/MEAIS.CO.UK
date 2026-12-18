@@ -1,6 +1,6 @@
 # MEAIS: the AI-native service house
 
-A 26-page static website for MEAIS / MEA IS LTD. The generated files are ready to serve directly; Python is needed only when editing and regenerating content. No Node dependencies or third-party browser scripts are needed for the site.
+A 28-page static website for MEAIS / MEA IS LTD. The generated files are ready to serve directly; Python is needed only when editing and regenerating content. No Node dependencies or third-party browser scripts are needed for the site.
 
 ## Edit and check
 
@@ -33,3 +33,7 @@ The site contains no fabricated client results, savings figures, certifications 
 ## Launch and measurement
 
 The main branch is authorised for publication. `assets/measurement-config.json` intentionally has no analytics ID and keeps the experiment disabled until a real account is configured and receipt is checked. See `docs/ab-test-plan.md`. `privacy/` and the compatible `privacy.html` alias describe the website implementation without fabricated company identifiers or retention periods.
+
+## Open-source AI setup service
+
+The approved service is sourced from `content/open-source-ai-service.json` and linked from the homepage, Foundations and related services. `content/ai-setup-checklist.json` supplies the supporting guide. Run `python scripts/build_ai_checklist.py` to regenerate the public PDF (requires reportlab); the checked-in PDF is served directly. See `docs/ai-setup-marketing-kit.md` for prepared launch copy and measurement limits.

@@ -1,0 +1,26 @@
+{
+  "slug": "open-source-ai-deployment-checklist",
+  "name": "Before you install a local AI model: a business checklist",
+  "category": "AI setup and support",
+  "summary": "Check workload, hardware, model licences, access, cost and maintenance before installing an open-source AI stack for your business.",
+  "intro": "A model that runs on a demonstration machine is not yet a business setup. Before installing local or self-hosted AI, write down the task, the users and the operating requirements. This checklist helps you decide what needs to be assessed before committing to hardware or a deployment.",
+  "sections": [
+    ["Define the work before choosing the model", "Describe the input, expected result and who will review it. Prepare representative examples, including missing or ambiguous information. A summarisation task, a document assistant and a transcription workflow can have different hardware, quality and integration needs. Decide how to judge a useful result before comparing models."],
+    ["Check model and software rights separately", "A runtime's licence does not automatically grant the same rights to the model it loads. Record the exact software version, model and intended use. Review commercial use, redistribution and relevant interface terms. Ollama and llama.cpp are runtime examples with MIT licences; vLLM uses Apache 2.0. Model terms still need a separate check, and a self-hosted interface may carry additional conditions."],
+    ["Assess the machine and the expected demand", "Record available memory, storage, operating system and any GPU resources. Consider concurrent users, context size and the response time the workflow can tolerate. Test representative work rather than buying hardware based on model size alone. A CPU-based setup may suit some smaller workloads; other tasks require a different environment."],
+    ["Draw the actual information path", "List what enters the system, where it is stored, which model handles it and where the output goes. Include document stores, external APIs, integrations, updates, telemetry and backups. The word local does not prove that every component operates without external connections. Identify the requirements before claiming that all information stays on site."],
+    ["Decide who can use and administer it", "Identify approved users, administrators and the actions each role needs. Check the selected software's authentication and permission capabilities. Do not expose a model endpoint or administrative interface to the internet without an appropriate access design. Keep credentials out of shared handover documents."],
+    ["Test the operating behaviour", "Measure quality on representative examples, resource use and response time. Check restart behaviour, missing inputs and important failure cases. If backups are part of the scope, agree what is backed up and test the recovery process. Record limitations and the conditions under which a person should take over."],
+    ["Include the ongoing cost and owner", "Count hardware or hosting, storage, electricity where relevant, software fees and the time needed for review and maintenance. Agree who handles updates, model changes and incidents. A free download can still need a paid operating process. Keep the supported components and response expectations explicit."],
+    ["Bring the right information to a setup review", "Share the model or application you want to use, the business task, expected users and the machine or cloud environment available. For an existing setup, include component versions and a description of the problem. Avoid sending credentials or confidential records in a first enquiry."]
+  ],
+  "takeaway": "A useful AI setup is not just a model that starts. It is a tested deployment with clear access, operating instructions and someone responsible for keeping it useful.",
+  "related": ["open-source-ai-setup-support", "private-ai", "agent-security"],
+  "download": "/assets/resources/ai-setup-checklist.pdf",
+  "sources": [
+    ["Ollama documentation", "https://docs.ollama.com/"],
+    ["vLLM documentation", "https://docs.vllm.ai/en/latest/"],
+    ["Open WebUI documentation and licence", "https://docs.openwebui.com/"],
+    ["llama.cpp project", "https://github.com/ggml-org/llama.cpp"]
+  ]
+}

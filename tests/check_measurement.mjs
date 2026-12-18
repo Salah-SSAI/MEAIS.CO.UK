@@ -14,7 +14,7 @@ async function run(config, savedChoice) {
     querySelector:sel=>sel==='[data-hero-cta]'?hero:null,
     createElement:tag=>({tagName:tag,attrs:{},listeners:{},children:[],setAttribute(k,v){this.attrs[k]=v;},addEventListener(k,v){this.listeners[k]=v;},append(...x){this.children.push(...x);},remove(){this.removed=true;}})
   };
-  const window={location:{origin:'https://www.meais.co.uk',pathname:'/',hostname:'www.meais.co.uk',reload(){}},crypto:{getRandomValues:x=>{x[0]=1;}}};
+  const window={location:{origin:'https://www.meais.co.uk',pathname:'/',hostname:'www.meais.co.uk',search:'?utm_source=linkedin&utm_medium=organic_social&utm_campaign=opensource_ai_setup&email=private@example.com',reload(){}},crypto:{getRandomValues:x=>{x[0]=1;}}};
   const context=vm.createContext({document,window,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},fetch:async()=>({ok:true,json:async()=>config}),Uint32Array,Date,URL,encodeURIComponent});
   vm.runInContext(source,context);
   for(let i=0;i<10;i++)await Promise.resolve();
@@ -43,6 +43,7 @@ assert.ok(!JSON.stringify(sent).includes('private@example.com'));
 assert.ok(!JSON.stringify(sent).includes('confidential'));
 assert.ok(!JSON.stringify(sent).includes('private-query'));
 assert.ok(sent.some(x=>x[1]==='page_view' && x[2].page_referrer==='https://www.google.com'));
+assert.ok(sent.some(x=>x[1]==='page_view' && x[2].page_location.includes('utm_source=linkedin')));
 const length=sent.length;result.window.meaisTrack('arbitrary_event');
 assert.equal(result.window.dataLayer.length,length);
 console.log('PASS: no collection when unconfigured or declined; opt-in gate, stable allocation and event parameter allowlist.');

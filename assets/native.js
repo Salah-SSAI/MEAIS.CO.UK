@@ -40,6 +40,10 @@
   }
   const form = document.getElementById('enquiry-form');
   if (form) {
+    if (window.location?.search?.includes('service=open-source-ai')) {
+      const interest = document.getElementById('interest');
+      if (interest) interest.value = 'Open-source AI setup and support';
+    }
     form.addEventListener('submit', event => {
       event.preventDefault();
       if (!form.reportValidity()) return;

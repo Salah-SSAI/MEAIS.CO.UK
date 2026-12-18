@@ -13,7 +13,7 @@ class Element {
   querySelector(selector) { return this.children[selector]; }
 }
 const ids = {};
-for (const id of ['workflow-data','workflow-panel','method-data','method-panel','enquiry-form','email-output','email-draft','email-link','copy-email','enquiry-status']) ids[id] = new Element();
+for (const id of ['workflow-data','workflow-panel','method-data','method-panel','enquiry-form','interest','email-output','email-draft','email-link','copy-email','enquiry-status']) ids[id] = new Element();
 const workflows = JSON.parse(fs.readFileSync('content/solutions.json', 'utf8'));
 ids['workflow-data'].textContent = JSON.stringify(workflows);
 ids['workflow-panel'].children = Object.fromEntries(['name','problem','summary','request','evidence','draft','approval','detail'].map(k => [`[data-${k}]`, new Element()]));
@@ -26,8 +26,9 @@ const diagramNodes = methods.map(() => new Element());
 let fields = new Map([['name','A visitor'],['workflow','<script>alert(1)</script>'],['systems','CRM'],['outcome','Less correction effort'],['interest','Build a Company Brain']]);
 ids['enquiry-form'].reportValidity = () => true;
 const document = { getElementById: id => ids[id], querySelectorAll: selector => ({'[data-workflow]':workflowButtons,'[data-method]':methodButtons,'[data-diagram-step]':diagramNodes}[selector] || []) };
-const context = vm.createContext({ document, window:{}, FormData: class { get(k) {return fields.get(k);} }, navigator: {clipboard:{writeText:async () => {throw new Error('Unavailable');}}}, encodeURIComponent });
+const context = vm.createContext({ document, window:{location:{search:'?service=open-source-ai'}}, FormData: class { get(k) {return fields.get(k);} }, navigator: {clipboard:{writeText:async () => {throw new Error('Unavailable');}}}, encodeURIComponent });
 vm.runInContext(fs.readFileSync('assets/native.js','utf8'), context);
+assert.equal(ids.interest.value,'Open-source AI setup and support');
 
 workflowButtons[2].listeners.click();
 assert.equal(ids['workflow-panel'].children['[data-request]'].textContent, workflows[2].request);
